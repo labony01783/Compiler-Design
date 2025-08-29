@@ -1,0 +1,6 @@
+let i as integer ;
+if (i === 3.0)
+ begin 
+
+stop;
+ end a
